@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aliens Entertainment | إعلام · تسويق · معارض</title>
+<meta name="description" content="Aliens Entertainment — شركة خدمات إعلامية وتسويق وإدارة معارض وفعاليات في ليبيا.">
+<meta property="og:title" content="Aliens Entertainment">
+<meta property="og:description" content="خدمات إعلامية، تسويق، وإدارة معارض وفعاليات.">
+<meta property="og:image" content="https://aliensentertainment.ly/assets/logo.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple:#5A0E92; --purple-deep:#2A0748; --purple-ink:#16052A;
+    --green:#4BA37E; --green-soft:#DDEFE6; --yellow:#F6EC3F;
+    --paper:#F4F3F6; --card:#FFFFFF; --ink:#1B1426; --muted:#5E5670; --line:#E3DFEA;
+    --radius:20px; --max:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  body{font-family:"Cairo",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .en{font-family:"Anton",sans-serif;letter-spacing:.02em}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(244,243,246,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{height:30px;width:auto}
+  .brand span{font-family:"Anton",sans-serif;font-size:22px;color:var(--purple);letter-spacing:.03em}
+  .links{display:flex;gap:28px;font-weight:600;color:var(--muted)}
+  .links a:hover{color:var(--purple)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;border-radius:999px;padding:12px 22px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--purple);color:#fff;box-shadow:0 8px 24px -8px rgba(90,14,146,.6)}
+  .btn-ghost{border:2px solid var(--purple);color:var(--purple)}
+  .btn-wa{background:#25D366;color:#06311A}
+
+  /* hero */
+  .hero{position:relative;padding:72px 0 96px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:auto -20% -40% auto;width:720px;height:720px;border-radius:50%;
+    background:radial-gradient(circle,rgba(75,163,126,.22),transparent 65%);pointer-events:none}
+  .hero::after{content:"";position:absolute;inset:-30% auto auto -15%;width:640px;height:640px;border-radius:50%;
+    background:radial-gradient(circle,rgba(90,14,146,.14),transparent 65%);pointer-events:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .tag{display:inline-block;background:var(--green-soft);color:#21704F;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:clamp(36px,5.4vw,64px);line-height:1.2;font-weight:900;color:var(--purple-ink)}
+  h1 em{font-style:normal;color:var(--purple);position:relative;white-space:nowrap}
+  h1 em::after{content:"";position:absolute;inset:auto 0 .08em 0;height:.28em;background:var(--yellow);z-index:-1;border-radius:4px}
+  .lead{font-size:19px;color:var(--muted);margin:22px 0 34px;max-width:560px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-logo{justify-self:center;width:min(380px,80%);height:auto;animation:hover 6s ease-in-out infinite}
+  @keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+
+  /* sections */
+  section{padding:96px 0}
+  .head{max-width:640px;margin-bottom:48px}
+  .eyebrow{font-family:"Anton",sans-serif;color:var(--green);letter-spacing:.18em;font-size:14px;direction:ltr;display:inline-block}
+  h2{font-size:clamp(28px,3.6vw,42px);font-weight:900;color:var(--purple-ink);line-height:1.3;margin-top:6px}
+  .head p{color:var(--muted);margin-top:12px;font-size:17px}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+  .svc:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(42,7,72,.35)}
+  .svc .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px;background:linear-gradient(160deg,var(--yellow),var(--green))}
+  .svc .ic svg{width:28px;height:28px;stroke:var(--purple-ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:22px;font-weight:800;color:var(--purple-ink);margin-bottom:8px}
+  .svc p{color:var(--muted)}
+  .svc ul{list-style:none;margin-top:16px;display:grid;gap:6px}
+  .svc li{font-weight:600;font-size:15px;padding-right:18px;position:relative}
+  .svc li::before{content:"";position:absolute;right:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--green)}
+
+  /* process (dark) */
+  .dark{background:var(--purple-ink);color:#EDE6F7;position:relative;overflow:hidden}
+  .dark::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff22 1px,transparent 1px);background-size:28px 28px;opacity:.5}
+  .dark .wrap{position:relative}
+  .dark h2{color:#fff}
+  .dark .head p{color:#B9AECB}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+  .step{border:1px solid #ffffff1f;border-radius:var(--radius);padding:26px 22px;background:#ffffff08}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:"Anton",sans-serif;font-size:40px;color:var(--yellow);display:block;line-height:1;margin-bottom:14px}
+  .step h3{font-size:19px;font-weight:800;color:#fff;margin-bottom:6px}
+  .step p{color:#B9AECB;font-size:15px}
+
+  /* work */
+  .work{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:220px;gap:18px}
+  .tile{border-radius:var(--radius);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:20px;color:#fff;font-weight:800}
+  .tile:nth-child(1){grid-row:span 2;background:linear-gradient(200deg,#7B2BC0,var(--purple-ink))}
+  .tile:nth-child(2){background:linear-gradient(200deg,var(--green),#1E5A43)}
+  .tile:nth-child(3){background:linear-gradient(200deg,#E6D92E,#5C9B3A)}
+  .tile:nth-child(4){grid-column:span 2;background:linear-gradient(200deg,#3D0A66,var(--green))}
+  .tile small{display:block;font-weight:600;opacity:.75}
+  .tile .badge{position:absolute;top:16px;left:16px;font-size:12px;background:#ffffff26;padding:4px 10px;border-radius:999px}
+
+  /* contact */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:36px}
+  .panel.accent{background:linear-gradient(160deg,var(--purple),var(--purple-deep));color:#fff;border:none;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+  .panel.accent h2{color:#fff}
+  .panel.accent p{color:#D9CCEB}
+  .info{display:grid;gap:18px}
+  .info a,.info div{display:flex;align-items:center;gap:14px;font-weight:700}
+  .info svg{width:22px;height:22px;flex:none;stroke:var(--purple);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .info small{display:block;color:var(--muted);font-weight:600;font-size:13px}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+  .socials{display:flex;gap:10px;margin-top:8px}
+  .socials a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line)}
+  .socials a:hover{background:var(--green-soft)}
+
+  footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer .wrap{padding-inline-end:96px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+
+  .float-wa{position:fixed;bottom:20px;left:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+  .float-wa svg{width:30px;height:30px;fill:#fff}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.hero-logo{animation:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  @media (max-width:900px){
+    .links{display:none}
+    .hero{padding:40px 0 72px}
+    .hero-grid{grid-template-columns:1fr;text-align:center;gap:32px}
+    .hero-logo{order:-1;width:min(170px,45%)}
+    .lead{margin-inline:auto}
+    .cta{justify-content:center}
+    .services,.contact{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .work{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+    .tile:nth-child(1){grid-row:span 1}
+    section{padding:72px 0}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    .nav .btn{padding:10px 16px;font-size:14px}
+    .brand span{font-size:19px}
+    .steps,.work{grid-template-columns:1fr}
+    .tile:nth-child(4){grid-column:span 1}
+    .panel{padding:26px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Aliens Entertainment"><img src="assets/mark.png" alt=""><span>ALIENS</span></a>
+    <nav class="links">
+      <a href="#services">خدماتنا</a>
+      <a href="#process">طريقة شغلنا</a>
+      <!-- <a href="#work">أعمالنا</a> -->
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary">احجز استشارة</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">إعلام · تسويق · معارض وفعاليات</span>
+        <h1>أفكار <em>من كوكب ثاني</em><br>لعلامتك التجارية</h1>
+        <p class="lead">Aliens Entertainment شريكك في الإنتاج الإعلامي والتسويق وتنظيم المعارض والفعاليات في ليبيا. نخطط وننفّذ وندير كل شي من الفكرة لين يوم الافتتاح.</p>
+        <div class="cta">
+          <a href="#contact" class="btn btn-primary">ابدأ مشروعك معانا</a>
+          <a href="#services" class="btn btn-ghost">شوف خدماتنا</a>
+        </div>
+      </div>
+      <img class="hero-logo" src="assets/logo.png" alt="شعار Aliens Entertainment" width="498" height="738">
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">OUR SERVICES</span>
+        <h2>كل اللي تحتاجه علامتك تحت سقف واحد</h2>
+        <p>من المحتوى للحملة الإعلانية للمعرض، فريق واحد يمسك المشروع كامل.</p>
+      </div>
+      <div class="services">
+        <article class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3z"/></svg></div>
+          <h3>الخدمات الإعلامية</h3>
+          <p>إنتاج محتوى مرئي يحكي قصتك بشكل يلفت الانتباه.</p>
+          <ul><li>تصوير فيديو وفوتوغرافي</li><li>مونتاج وموشن جرافيك</li><li>تغطية إعلامية للفعاليات</li></ul>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div>
+          <h3>التسويق</h3>
+          <p>استراتيجيات وحملات توصّل علامتك للناس الصح.</p>
+          <ul><li>إدارة منصات التواصل</li><li>حملات إعلانية ممولة</li><li>هوية بصرية وتصميم</li></ul>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>إدارة المعارض والفعاليات</h3>
+          <p>تنظيم متكامل من التخطيط والتصميم لين التنفيذ على الأرض.</p>
+          <ul><li>تصميم وتجهيز الأجنحة</li><li>إدارة وتنظيم المعارض</li><li>إطلاق المنتجات والمؤتمرات</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="dark">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">HOW WE WORK</span>
+        <h2>من الفكرة للهبوط، بخطوات واضحة</h2>
+        <p>نشتغل معاك خطوة بخطوة باش النتيجة تطلع زي ما تبيها وفي وقتها.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>نسمعوا منك</h3><p>نفهموا أهدافك وجمهورك وميزانيتك.</p></div>
+        <div class="step reveal"><h3>نخططوا</h3><p>نقدموا فكرة إبداعية وخطة تنفيذ واضحة.</p></div>
+        <div class="step reveal"><h3>ننفّذوا</h3><p>فريقنا يمسك الإنتاج والتجهيز بكل تفاصيله.</p></div>
+        <div class="step reveal"><h3>نقيسوا</h3><p>نتابعوا النتائج ونطوروا في كل مرة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hidden until there are real projects: remove the "hidden" attribute (and restore the nav link) to show it -->
+  <section id="work" hidden>
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">OUR WORK</span>
+        <h2>من أعمالنا</h2>
+        <p>نماذج من مشاريع ومعارض اشتغلنا عليها.</p>
+      </div>
+      <!-- TODO: replace tiles with real project photos -->
+      <div class="work">
+        <div class="tile reveal"><span class="badge">معرض</span><div>اسم المعرض<small>العميل · السنة</small></div></div>
+        <div class="tile reveal"><span class="badge">حملة</span><div>اسم الحملة<small>العميل · السنة</small></div></div>
+        <div class="tile reveal"><span class="badge">إنتاج</span><div>فيديو تعريفي<small>العميل · السنة</small></div></div>
+        <div class="tile reveal"><span class="badge">فعالية</span><div>إطلاق منتج<small>العميل · السنة</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div class="panel accent reveal">
+        <div>
+          <span class="eyebrow" style="color:var(--yellow)">LET'S TALK</span>
+          <h2>عندك فكرة؟ خلينا نطلّعوها للنور</h2>
+          <p>كلمنا على واتساب ونرجعولك في أسرع وقت بعرض يناسب مشروعك.</p>
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/218913763488" target="_blank" rel="noopener" style="align-self:flex-start">راسلنا على واتساب</a>
+      </div>
+      <div class="panel reveal">
+        <div class="info">
+          <a href="tel:+218913763488"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>الهاتف</small><span class="ltr">+218 91 376 3488</span></span></a>
+          <!-- TODO: confirm email, then remove "hidden" -->
+          <a href="mailto:info@aliensentertainment.ly" hidden><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span><small>البريد الإلكتروني</small><span class="ltr">info@aliensentertainment.ly</span></span></a>
+          <!-- TODO: confirm address, then remove "hidden" -->
+          <div hidden><svg viewBox="0 0 24 24"><path d="M12 22s8-6.5 8-13a8 8 0 0 0-16 0c0 6.5 8 13 8 13z"/><circle cx="12" cy="9" r="3"/></svg><span><small>العنوان</small>طرابلس، ليبيا</span></div>
+        </div>
+        <!-- TODO: add real social URLs, then remove "hidden" -->
+        <div class="socials" aria-label="حساباتنا" hidden>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#5A0E92" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#5A0E92"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="#5A0E92"><path d="M14 9V7c0-1 .5-1.5 1.5-1.5H17V2h-3c-3 0-4 2-4 4.5V9H7v3.5h3V22h4v-9.5h3l.5-3.5z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="#5A0E92"><path d="M16.5 2h-3.3v13.2a2.9 2.9 0 1 1-2.1-2.8V9a6.3 6.3 0 1 0 5.4 6.2V8.5a7.7 7.7 0 0 0 4.5 1.4V6.6a4.5 4.5 0 0 1-4.5-4.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Aliens Entertainment. جميع الحقوق محفوظة.</span>
+    <span class="en" style="color:var(--purple)">ALIENSENTERTAINMENT.LY</span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/218913763488" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+  document.getElementById('y').textContent=new Date().getFullYear();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
